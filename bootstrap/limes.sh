@@ -121,7 +121,7 @@ if command -v lim &>/dev/null; then
 else
     echo "Installing lim from $REPO..."
 fi
-"$CARGO" install --path "$REPO"
+"$CARGO" install --locked --path "$REPO"
 
 # Only after a build that succeeded: a stamp written eagerly would mark a failed install
 # as current and skip the retry.
