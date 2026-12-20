@@ -79,7 +79,7 @@ if command -v rosa &>/dev/null; then
 else
     echo "Installing rosa from $REPO..."
 fi
-"$CARGO" install --path "$REPO"
+"$CARGO" install --locked --path "$REPO"
 
 # Only after a build that succeeded: a stamp written eagerly would mark a failed install as
 # current and skip the retry.
